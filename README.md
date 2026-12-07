@@ -56,7 +56,7 @@ account-monitor-bot/
 │
 ├── requirements.txt         # Python dependencies
 ├── README.md                # Project documentation (this file)
-├── .env                     # Environment variables (sensitive data)
+├── .env.example             # Environment variable template (safe to commit)
 ├── Dockerfile               # Docker configuration for deployment
 └── Procfile                 # Process definition for deployment platforms (e.g., Railway)
 ```
